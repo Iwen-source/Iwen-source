@@ -20,7 +20,7 @@
 | 项目 | 说明 | 技术 |
 | --- | --- | --- |
 | [dsh-agent-behavior-analyst](https://github.com/Iwen-source/dsh-agent-behavior-analyst) | 五端通用的 AI Agent 会话日志复盘技能（DSH / Claude Code / Codex / WorkBuddy / Antigravity），纯 Python 标准库实现 R01–R20 规则诊断并输出带锚点的修复补丁 | Python · JSONL · Agent Skills |
-| [ai-cloud-brain-medical-system](https://github.com/Iwen-source/ai-cloud-brain-medical-system) | 云医院与 CT 影像工作台一体化系统：Spring Cloud 医院后端、Vue 3 前端与独立版 CT 工作台（Spring Boot + FastAPI 影像服务） | Java · Spring Cloud · Vue 3 · FastAPI · PostgreSQL |
+| [cloud-hospital-ct-workbench](https://github.com/Iwen-source/cloud-hospital-ct-workbench) | 云医院与 CT 影像工作台一体化系统（东软集团实习项目）：Spring Cloud 微服务医院后端、Vue 3 前端、Spring Boot CT 影像工作站与 FastAPI / SimpleITK 影像服务 | Java · Spring Cloud · Vue 3 · FastAPI · PostgreSQL |
 | [myriad-intelligence-hub](https://github.com/Iwen-source/myriad-intelligence-hub) | 万象智枢多场景智能分析平台，覆盖能源、环境、金融风控、医疗与交通，串联 Spring Boot、Vue 3 与 Python 推理服务并通过 WebSocket 推送实时告警 | Spring Boot · Vue 3 · MySQL · Python · WebSocket |
 
 ## 🌱 Open Source
