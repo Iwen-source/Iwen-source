@@ -26,6 +26,7 @@
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
 | [**deadline-debt-auditor**](https://github.com/Iwen-source/deadline-debt-auditor) | 面向 Spring Cloud + Vue (axios) 调用链的确定性超时与重试预算审计技能；结合 Agent Skill 与 Python 静态分析引擎，输出带源码证据的预算冲突、重试放大与写操作重复执行风险报告 | `Python` `Agent Skills` `Spring Cloud` `Static Analysis` |
+| [**mock-reality-check**](https://github.com/Iwen-source/mock-reality-check) | 检查 Python 与可识别的 TypeScript / JavaScript 测试中的 Mock 契约漂移和弱断言，支持有限微变异验证；提供 DSH 插件与独立 Python CLI | `Python` `Agent Skills` `DSH` `Mutation Testing` |
 | [**dsh-agent-behavior-analyst**](https://github.com/Iwen-source/dsh-agent-behavior-analyst) | 五端通用的 AI Agent 会话日志复盘技能（DSH / Claude Code / Codex / WorkBuddy / Antigravity）；纯 Python 标准库实现 R01–R20 规则诊断，输出带证据锚点的修复补丁 | `Python` `JSONL` `Agent Skills` `Observability` |
 
 ### Full-Stack, Game & On-Device Apps
