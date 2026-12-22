@@ -33,6 +33,7 @@
 
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
+| [**DriveSentinel**](https://github.com/Iwen-source/DriveSentinel) | 基于 Backblaze 真实数据（2.85 亿+ 快照）的全栈硬盘运维与数据抢救平台：Spring Boot 3 + Vue 3 + FastAPI + PostgreSQL（Flyway），覆盖实盘 SMART 采集、SSE 实时告警、工单驱动的文件级迁移（断点续传 + SHA-256 校验）与只读镜像签名雕刻恢复 | `Java` `Spring Boot` `Vue 3` `FastAPI` `PostgreSQL` |
 | [**BluffHouse**](https://github.com/Iwen-source/BluffHouse) | 4 人第一人称在线「吹牛 + 俄罗斯轮盘」桌面博弈游戏；纯 C# 9 零引擎依赖规则内核、Host 权威联机与 Steamworks.NET 接入，配备 100+ 自动化测试与 10000 局平衡压测 | `C#` `Unity 6` `FishNet` `Steamworks.NET` |
 | [**cert-photo-mp**](https://github.com/Iwen-source/cert-photo-mp) | 纯端侧「证件照 + 离线文档工作台」微信小程序（文件 0 上传）：支持智能解析报名要求、300 DPI 无损注入、二分压 KB 与六寸排版，并内置多图/Word/PDF 互转、论文相似度查重、AIGC 痕迹检测与保留引文的学术润色 | `JavaScript` `WeChat MP` `Canvas 2D` `ONNX` `PDF/DOCX` |
 | [**cloud-hospital-ct-workbench**](https://github.com/Iwen-source/cloud-hospital-ct-workbench) | 云医院与 CT 影像工作台一体化系统（东软集团实习项目）：Spring Cloud 微服务医院后端、Vue 3 前端、Spring Boot CT 影像工作站与 FastAPI / SimpleITK 医学影像服务 | `Java` `Spring Cloud` `Vue 3` `FastAPI` `PostgreSQL` |
