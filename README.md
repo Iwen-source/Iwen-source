@@ -16,16 +16,18 @@
 
 - **后端与微服务**：Java、Spring Boot / Spring Cloud、REST API、JWT 认证授权与 MySQL / PostgreSQL 数据建模
 - **全栈与跨语言集成**：Vue 3 + Element Plus 前端界面、WebSocket 实时推送、Java 对接 Python / FastAPI 推理与医学影像服务
-- **AI Agent 工具链**：面向 DSH、Claude Code、Codex、WorkBuddy、Antigravity 的会话日志诊断技能，以及 Spring Cloud + Vue 调用链超时与重试预算静态审计工具
+- **AI Agent 工具链**：面向 DSH、Claude Code、Codex、WorkBuddy、Antigravity 的会话日志诊断技能，以及 Spring Cloud + axios 调用链超时与重试预算静态审计工具
 - **游戏联机与端侧应用**：Unity 6 + FishNet / Steamworks.NET Host 权威联机与纯 C# 规则内核；微信小程序纯端侧图像处理、300 DPI 无损注入与轻量文档工具
 
 ## 🧩 Featured Projects
 
 ### AI Agent & Engineering Tooling
 
+> 三款技能均已上架 DSH 插件市场。
+
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
-| [**deadline-debt-auditor**](https://github.com/Iwen-source/deadline-debt-auditor) | 面向 Spring Cloud + Vue (axios) 调用链的确定性超时与重试预算审计技能；结合 Agent Skill 与 Python 静态分析引擎，输出带源码证据的预算冲突、重试放大与写操作重复执行风险报告 | `Python` `Agent Skills` `Spring Cloud` `Static Analysis` |
+| [**deadline-debt-auditor**](https://github.com/Iwen-source/deadline-debt-auditor) | 面向 Spring Cloud + axios 调用链的确定性超时与重试预算审计技能；结合 Agent Skill 与 Python 静态分析引擎，输出带源码证据的预算冲突、重试放大与写操作重复执行风险报告 | `Python` `Agent Skills` `Spring Cloud` `Static Analysis` |
 | [**mock-reality-check**](https://github.com/Iwen-source/mock-reality-check) | 检查 Python 与可识别的 TypeScript / JavaScript 测试中的 Mock 契约漂移和弱断言，支持有限微变异验证；提供 DSH 插件与独立 Python CLI | `Python` `Agent Skills` `DSH` `Mutation Testing` |
 | [**dsh-agent-behavior-analyst**](https://github.com/Iwen-source/dsh-agent-behavior-analyst) | 五端通用的 AI Agent 会话日志复盘技能（DSH / Claude Code / Codex / WorkBuddy / Antigravity）；纯 Python 标准库实现 R01–R20 规则诊断，输出带证据锚点的修复补丁 | `Python` `JSONL` `Agent Skills` `Observability` |
 
@@ -33,7 +35,7 @@
 
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
-| [**DriveSentinel**](https://github.com/Iwen-source/DriveSentinel) | 基于 Backblaze 真实数据（2.85 亿+ 快照）的全栈硬盘运维与数据抢救平台：Spring Boot 3 + Vue 3 + FastAPI + PostgreSQL（Flyway），覆盖实盘 SMART 采集、SSE 实时告警、工单驱动的文件级迁移（断点续传 + SHA-256 校验）与只读镜像签名雕刻恢复 | `Java` `Spring Boot` `Vue 3` `FastAPI` `PostgreSQL` |
+| **DriveSentinel**（私有仓库） | 基于 Backblaze 真实数据（2.85 亿+ 快照）的全栈硬盘运维与数据抢救平台：Spring Boot 3 + Vue 3 + FastAPI + PostgreSQL（Flyway），覆盖实盘 SMART 采集、SSE 实时告警、工单驱动的文件级迁移（断点续传 + SHA-256 校验）与只读镜像签名雕刻恢复 | `Java` `Spring Boot` `Vue 3` `FastAPI` `PostgreSQL` |
 | [**BluffHouse**](https://github.com/Iwen-source/BluffHouse) | 4 人第一人称在线「吹牛 + 俄罗斯轮盘」桌面博弈游戏；纯 C# 9 零引擎依赖规则内核、Host 权威联机与 Steamworks.NET 接入，配备 100+ 自动化测试与 10000 局平衡压测 | `C#` `Unity 6` `FishNet` `Steamworks.NET` |
 | [**cert-photo-mp**](https://github.com/Iwen-source/cert-photo-mp) | 纯端侧「证件照 + 离线文档工作台」微信小程序（文件 0 上传）：支持智能解析报名要求、300 DPI 无损注入、二分压 KB 与六寸排版，并内置多图/Word/PDF 互转、论文相似度查重、AIGC 痕迹检测与保留引文的学术润色 | `JavaScript` `WeChat MP` `Canvas 2D` `ONNX` `PDF/DOCX` |
 | [**cloud-hospital-ct-workbench**](https://github.com/Iwen-source/cloud-hospital-ct-workbench) | 云医院与 CT 影像工作台一体化系统（东软集团实习项目）：Spring Cloud 微服务医院后端、Vue 3 前端、Spring Boot CT 影像工作站与 FastAPI / SimpleITK 医学影像服务 | `Java` `Spring Cloud` `Vue 3` `FastAPI` `PostgreSQL` |
